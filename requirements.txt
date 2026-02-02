@@ -1,0 +1,3 @@
+# sys-config-backup requires no third-party dependencies.
+# All functionality uses the Python 3.6+ standard library.
+# This file exists for tooling compatibility.
