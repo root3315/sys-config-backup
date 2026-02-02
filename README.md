@@ -182,7 +182,19 @@ System configuration files collected:
 ```
 /etc/hostname, /etc/hosts, /etc/fstab, /etc/resolv.conf,
 /etc/nsswitch.conf, /etc/locale.conf, /etc/vconsole.conf,
-/etc/mkinitcpio.conf, /etc/environment
+/etc/mkinitcpio.conf, /etc/environment, /etc/passwd,
+/etc/group, /etc/shells, /etc/login.defs, /etc/adduser.conf,
+/etc/deluser.conf, /etc/ssh/ssh_config, /etc/ssh/sshd_config,
+/etc/sudoers, /etc/sudoers.d, /etc/apt/sources.list,
+/etc/apt/sources.list.d, /etc/apt/apt.conf, /etc/apt/preferences,
+/etc/yum.repos.d, /etc/dnf/dnf.conf, /etc/pacman.conf,
+/etc/pacman.d/mirrorlist, /etc/default/grub, /etc/modprobe.d,
+/etc/security/limits.conf, /etc/sysctl.conf, /etc/sysctl.d,
+/etc/udev/rules.d, /etc/systemd/system, /etc/crontab,
+/etc/ld.so.conf, /etc/ld.so.conf.d, /etc/profile,
+/etc/bash.bashrc, /etc/zsh/zshrc, /etc/docker/daemon.json,
+/etc/NetworkManager/NetworkManager.conf,
+/etc/NetworkManager/system-connections
 ```
 
 Override the backup root with `--backup-root` on any command, or set a custom list of dotfiles with `--dotfiles`.
